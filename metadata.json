@@ -1,0 +1,5 @@
+{
+  "name": "Student Leave Management System",
+  "description": "A comprehensive system for students to apply for leave or on-duty, and for faculty and HODs to manage and approve these requests with insightful analytics.",
+  "requestFramePermissions": []
+}
